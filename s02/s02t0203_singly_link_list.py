@@ -1,6 +1,5 @@
 # Importando class Node
-# Importando class Node
-from s02t0201_Linked_list import Node
+from s02t0108_node import Node
 
 # Creando la clase de una lista enlazada
 class SinglyLinkedList:
